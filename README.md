@@ -2,7 +2,7 @@
 
 A party game for Android about saying words backwards. Pass one phone around, 2 to 8 players.
 
-**[Download ReVoicer.apk](https://github.com/EpicMades/ReVoicer-app/raw/main/ReVoicer.apk)** (version 1.1)
+**[Download ReVoicer.apk](https://github.com/EpicMades/ReVoicer-app/raw/main/ReVoicer.apk)** (version 1.2)
 
 You need Android 8 or newer.
 
@@ -13,7 +13,7 @@ You need Android 8 or newer.
 3. Record yourself saying it, then play it to hear it backwards.
 4. Record yourself copying the backwards sound. It gets flipped again, so a good try sounds like the real word.
 5. Pass the phone on. The next player listens and types a guess. If they get it right, you score a point.
-6. The first player guesses the last player's word to finish the round.
+6. The first player guesses the last player's word to finish the round. Then you can switch up the order or keep it.
 
 The next player should stay out of earshot while you record. Hold a player's bubble to fix a name or score, or to remove them.
 
