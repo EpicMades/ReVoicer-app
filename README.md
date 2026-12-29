@@ -2,7 +2,7 @@
 
 A party game for Android about saying words backwards. Pass one phone around, 2 to 8 players.
 
-**[Download ReVoicer.apk](https://github.com/EpicMades/ReVoicer-app/raw/main/ReVoicer.apk)** (version 1.5)
+**[Download ReVoicer.apk](https://github.com/EpicMades/ReVoicer-app/raw/main/ReVoicer.apk)** (version 1.6)
 
 You need Android 8 or newer.
 
@@ -16,6 +16,8 @@ You need Android 8 or newer.
 6. The first player guesses the last player's word to finish the round. Then you can switch up the order or keep it.
 
 Don't like your word? You can skip any time before you pass it on, even after recording, and a new word gives you both recordings back. You get 1 free skip per game. After that you can still skip once a turn, but if you don't score that round, you lose a point. Scores never go below 0.
+
+Quiet lobby music plays between recordings. Tap the note button to turn it off.
 
 The next player should stay out of earshot while you record. Hold a player's bubble to fix a name or score, or to remove them.
 
