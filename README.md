@@ -2,7 +2,7 @@
 
 A party game for Android about saying words backwards. Pass one phone around, 2 to 8 players.
 
-**[Download ReVoicer.apk](https://github.com/EpicMades/ReVoicer-app/raw/main/ReVoicer.apk)** (version 1.7)
+**[Download ReVoicer.apk](https://github.com/EpicMades/ReVoicer-app/raw/main/ReVoicer.apk)** (version 1.7.1)
 
 You need Android 8 or newer.
 
